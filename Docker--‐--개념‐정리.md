@@ -82,17 +82,6 @@ volumes:
 wsl docker-compose down  # Compose 종료
 </code></pre>
 <hr>
-<h2>5. Docker 개념 요약</h2>
-<ol>
-<li><strong>컨테이너 기반 가상화 기술로 가볍고 빠름</strong></li>
-<li><strong>이미지 → 컨테이너 실행 (불변 템플릿 vs 실행 환경 차이점 이해 필수)</strong></li>
-<li><strong>컨테이너 데이터는 기본적으로 휘발성, 데이터를 유지하려면 볼륨 사용</strong></li>
-<li><strong>여러 컨테이너 간 통신을 위해 Docker 네트워크 필요</strong></li>
-<li><strong>Docker Compose를 활용하면 여러 컨테이너를 쉽게 관리 가능</strong></li>
-</ol>
-<hr>
-<p>이제 <strong>이 문서를 GitHub Wiki에 그대로 올리면</strong><br>
-<strong>Docker 개념, 네트워크, 볼륨, 명령어 정리까지 완벽한 문서가 될 거야!</strong> 🚀<br>
-혹시 추가할 내용 있으면 말해줘! 😊</p></body></html><!--EndFragment-->
+
 </body>
 </html>
