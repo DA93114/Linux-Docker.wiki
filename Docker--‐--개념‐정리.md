@@ -17,7 +17,7 @@
 Docker Compose | 여러 컨테이너를 한 번에 실행할 수 있는 설정 파일
 
 <hr>
-## 2. Docker 네트워크 개념
+<h2> 2. Docker 네트워크 개념</h2>
 Docker에서 컨테이너 간 통신을 위해 **네트워크(Network)**를 사용합니다.
 
 ### 2.1 Docker 네트워크란?
