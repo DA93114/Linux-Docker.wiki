@@ -2,7 +2,7 @@
 
 Windows Subsystem for Linux(WSL)에서 사용할 수 있는 주요 명령어 목록입니다.
 
-## 📌 WSL 기본 명령어
+## WSL 기본 명령어
 | 명령어 | 설명 |
 |--------|------|
 | `wsl` | 기본적으로 WSL을 실행하는 명령어 |
@@ -21,7 +21,7 @@ Windows Subsystem for Linux(WSL)에서 사용할 수 있는 주요 명령어 목
 
 ---
 
-## 🛠 WSL 환경 관련 명령어
+## WSL 환경 관련 명령어
 | 명령어 | 설명 |
 |--------|------|
 | `cat /etc/os-release` | 현재 실행 중인 리눅스 배포판 정보 확인 |
@@ -35,7 +35,7 @@ Windows Subsystem for Linux(WSL)에서 사용할 수 있는 주요 명령어 목
 
 ---
 
-## 📂 파일 및 디렉터리 관련 명령어
+## 파일 및 디렉터리 관련 명령어
 | 명령어 | 설명 |
 |--------|------|
 | `ls` | 현재 디렉터리의 파일 목록 출력 |
@@ -49,7 +49,7 @@ Windows Subsystem for Linux(WSL)에서 사용할 수 있는 주요 명령어 목
 
 ---
 
-## 🌐 네트워크 관련 명령어
+## 네트워크 관련 명령어
 | 명령어 | 설명 |
 |--------|------|
 | `ifconfig` 또는 `ip a` | 네트워크 인터페이스 정보 확인 |
@@ -61,7 +61,7 @@ Windows Subsystem for Linux(WSL)에서 사용할 수 있는 주요 명령어 목
 
 ---
 
-## 📦 소프트웨어 설치 및 패키지 관리
+## 소프트웨어 설치 및 패키지 관리
 | 명령어 | 설명 |
 |--------|------|
 | `sudo apt update` | 패키지 목록 업데이트 (Ubuntu 계열) |
@@ -72,7 +72,7 @@ Windows Subsystem for Linux(WSL)에서 사용할 수 있는 주요 명령어 목
 
 ---
 
-## 🔄 WSL과 Windows 간 파일 공유
+## WSL과 Windows 간 파일 공유
 | 명령어 | 설명 |
 |--------|------|
 | `explorer.exe .` | 현재 WSL 디렉터리를 Windows 파일 탐색기로 열기 |
